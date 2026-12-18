@@ -1,11 +1,27 @@
 # The package can also be accessed on Git Hub (https://github.com/abhidhamija007-ai/Walkability-Git-Hub-/tree/main)  
 
-In the Final_Walkability_Package 
-there are four folders 
+# Overview of the Final_Walkability_Package
 
-1) Virtual Environment 
-2) Original_file_which_was_used_for_replication : this file has the original codes that were used to replicate different methods 
-3) Our_Reproducibility_Project : it is to use the data sets provided by the author and develop similar outcomes in python 
-4) Our_Replicability_Project : here the codes from the 2) one and area or AOI was taken from the original challenge was combined 
+The Final_Walkability_Package contains four main folders:
 
-Note every folder has it own readme file , read that for further understanding which file contains what and which file to access first 
+### 1. Virtual Environment
+
+Contains the Python virtual environment and the required packages and dependencies for running the project.
+
+###  2. Original_File_Which_Was_Used_for_Replication
+
+Contains the original codes used to replicate the different methods implemented in the study.
+
+### 3. Our_Reproducibility_Project
+
+Contains the Python codes and related files used to reproduce similar results using the datasets provided by the original authors.
+
+### 4. Our_Replicability_Project
+
+Combines the codes from Folder 2 (Original_File_Which_Was_Used_for_Replication) with the Area of Interest (AOI) from the original challenge to conduct the replicability analysis.
+
+#### Important Note:
+
+Each folder contains its own README file, which provides further details about its contents, the purpose of the files, and the order in which they should be accessed or executed.
+
+Please read the README file in each folder carefully before proceeding. This will help you understand the project structure, identify the relevant files, and follow the correct sequence of steps to reproduce or replicate the analysis. 
