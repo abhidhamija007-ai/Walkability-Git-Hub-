@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Al-Baghdadi neighborhood, Jeddah.kml</name>
+	<StyleMap id="inline">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#inline0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#inline2</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="inline0">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="inline2">
+		<LineStyle>
+			<color>ff0000ff</color>
+			<width>2</width>
+		</LineStyle>
+		<PolyStyle>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Placemark>
+		<name>Al-Baghdadi neighborhood, Jeddah</name>
+		<styleUrl>#inline</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						39.18736878725536,21.50261976944249,0 39.18592102345444,21.50252951003714,0 39.18359586082256,21.50232277884015,0 39.18394602687334,21.50137123336123,0 39.18455670344443,21.50022953816804,0 39.18478939970629,21.49969382158964,0 39.18485906812934,21.49940227368161,0 39.18494540123083,21.49899094589206,0 39.18503697433493,21.49841385517823,0 39.18537185739373,21.49692372662815,0 39.1854846697544,21.49629550707836,0 39.1858329357852,21.49508013215133,0 39.18599027400229,21.494427219696,0 39.18627628869632,21.49443967675889,0 39.18641432517259,21.49446877721187,0 39.18656547553456,21.49447626203895,0 39.18678503490032,21.49449735376798,0 39.1871520729497,21.49452902117206,0 39.18755358271162,21.49451645388187,0 39.1883611028753,21.49461584258336,0 39.18876810433531,21.49463259257712,0 39.18840762471915,21.49596888510773,0 39.18778656505168,21.4978321579223,0 39.18780293690659,21.49957014380246,0 39.18772221614675,21.50078748436693,0 39.18757473330756,21.50161746985936,0 39.18739969456701,21.50256289681525,0 39.18738648933648,21.50265156729333,0 39.18736878725536,21.50261976944249,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	</Placemark>
+</Document>
+</kml>
