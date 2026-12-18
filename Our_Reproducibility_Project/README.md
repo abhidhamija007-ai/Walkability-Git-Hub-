@@ -1,12 +1,20 @@
-Which file to access in Our_Reproducibility_Project_Folder
+# Which Files Should Be Accessed in the `Our_Reproducibility_Project` Folder?
 
-1) Data Folder ; which contains the data files provided by the paper author like excel file, geoJson file also the ArcGIS shapefiles.
+The `Our_Reproducibility_Project` folder contains the following files and subfolders:
 
-2) The Jeddha_Reproducibly_Project folder contains the following
+**1. Data Folder**
 
- i) Jeddha_reproducibility_juypyter notebook ; as the name suggest it contains the juypyter notebook to access the reproducibly work
+- Contains the datasets provided by the original paper's authors, including Excel files, GeoJSON files, and ArcGIS shapefiles. These datasets are used as inputs for reproducing the analysis.
 
+**2. Jeddah_Reproducibility_Project Folder**
 
- ii) Output folders where the maps are saved 
+This folder contains the following:
 
+**i. Jupyter Notebook**
+
+- Contains the Jupyter notebook required to perform the reproducibility analysis in Python.
+
+**ii. Output Folders**
+
+- Contain the output files, including the maps generated and saved during the analysis.
 
